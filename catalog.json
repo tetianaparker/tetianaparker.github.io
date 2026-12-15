@@ -1620,6 +1620,30 @@
  ],
  "faire_packs": [
   {
+   "pack": 1,
+   "name": "Wildflower",
+   "flowers": [
+    "Pink Cosmos",
+    "California Poppy",
+    "Cornflower",
+    "Daisy",
+    "Lavender",
+    "Buttercup"
+   ]
+  },
+  {
+   "pack": 2,
+   "name": "Wildflower",
+   "flowers": [
+    "Sweet Pea",
+    "Corn Poppy",
+    "Forget-Me-Not",
+    "Gerbera",
+    "Iceland Poppy",
+    "Bluebell"
+   ]
+  },
+  {
    "pack": 3,
    "name": "White Garden",
    "flowers": [
@@ -1821,18 +1845,6 @@
     "Love-in-a-mist",
     "Broom",
     "Strawberry Daylily"
-   ]
-  },
-  {
-   "pack": 20,
-   "name": "Meadow Mix",
-   "flowers": [
-    "Hosta",
-    "Cuphea",
-    "Pink Hollyhock",
-    "Spiderwort",
-    "Peace Rose",
-    "Leadplant"
    ]
   }
  ],
