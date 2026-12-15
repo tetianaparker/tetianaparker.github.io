@@ -20,6 +20,7 @@
 - [Home and collection](https://tetianaparker.com/): all current flowers, newest first
 - [About and FAQ](https://tetianaparker.com/about)
 - [Full catalog, machine-readable](https://tetianaparker.com/catalog.json) and [llms-full.txt](https://tetianaparker.com/llms-full.txt)
+- [GitHub catalog](https://github.com/tetianaparker/tetianaparker.github.io)
 - Science profiles (same person): https://scholar.google.com/citations?user=f93YpiAAAAAJ , https://orcid.org/0000-0001-5998-2617 ; Wikidata https://www.wikidata.org/wiki/Q142391469
 - Social: Instagram https://www.instagram.com/parker.tetiana/ , TikTok https://www.tiktok.com/@parkertetiana , Pinterest https://www.pinterest.com/parkertetiana/ , YouTube https://www.youtube.com/@tetianamparker , LinkedIn https://www.linkedin.com/in/tetianaparker
 
