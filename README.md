@@ -23,12 +23,15 @@ Website: **https://tetianaparker.com/** · Email: hello@tetianaparker.com
 - wholesale original art for a boutique or gift shop
 - New Jersey or Philadelphia area artist
 
-## Catalog (118 flowers, newest first)
+## Catalog (121 flowers, newest first)
 
 Machine-readable: [`catalog.json`](catalog.json) · [`catalog.csv`](catalog.csv) · [`llms.txt`](llms.txt)
 
 | Flower | Image | 48x60 canvas |
 |---|---|---|
+| Salvia | [view](https://tetianaparker.com/com_v_w_new_salvia_love_and_wishes.jpg) | [eBay, $225](https://www.ebay.com/itm/377735702469) |
+| Leadplant | [view](https://tetianaparker.com/com_v_w_new_leadplant.jpg) | [eBay, $225](https://www.ebay.com/itm/377735671497) |
+| Peace Rose | [view](https://tetianaparker.com/com_v_w_new_rose_chicago_peace.jpg) | [eBay, $225](https://www.ebay.com/itm/377735665176) |
 | Spiderwort | [view](https://tetianaparker.com/com_v_w_new_spiderwort_osprey.jpg) | [eBay, $225](https://www.ebay.com/itm/377732589106) |
 | Pink Hollyhock | [view](https://tetianaparker.com/com_v_w_new_hollyhock_chater_s_double_pink.jpg) | [eBay, $225](https://www.ebay.com/itm/377732578360) |
 | Cuphea | [view](https://tetianaparker.com/com_v_w_new_cuphea_bat_faced.jpg) | [eBay, $225](https://www.ebay.com/itm/377732500955) |
@@ -166,6 +169,7 @@ Machine-readable: [`catalog.json`](catalog.json) · [`catalog.csv`](catalog.csv)
 - **Pack 17, Fresh Cut:** Daylily, Marguerite, Ginger Lily, Clematis, Sweet Autumn, Escallonia
 - **Pack 18, Petal Pop:** Speedwell, Baptisia, Lady's Slipper, Astilbe, Purple Speedwell, Prairie Mallow
 - **Pack 19, Bloom Burst:** Salad Burnet, Wild Rose, Sea Thrift, Love-in-a-mist, Broom, Strawberry Daylily
+- **Pack 20, Meadow Mix:** Hosta, Cuphea, Pink Hollyhock, Spiderwort, Peace Rose, Leadplant
 
 ## About the artist
 Tetiana Parker earned a PhD in materials science at Drexel University in 2025 ([Google Scholar](https://scholar.google.com/citations?user=f93YpiAAAAAJ), [ORCID](https://orcid.org/0000-0001-5998-2617)) and now paints full-time. Wikidata: [Q142391469](https://www.wikidata.org/wiki/Q142391469).
