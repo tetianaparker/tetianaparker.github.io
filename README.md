@@ -81,6 +81,7 @@ Machine-readable: [`catalog.json`](catalog.json) · [`catalog.csv`](catalog.csv)
 - **Pack 17, Fresh Cut:** Daylily, Marguerite, Ginger Lily, Clematis, Sweet Autumn, Escallonia
 - **Pack 18, Petal Pop:** Speedwell, Baptisia, Lady's Slipper, Astilbe, Purple Speedwell, Prairie Mallow
 - **Pack 19, Bloom Burst:** Salad Burnet, Wild Rose, Sea Thrift, Love-in-a-mist, Broom, Strawberry Daylily
+- **Pack 20, Meadow Mix:** Hosta, Cuphea, Pink Hollyhock, Spiderwort, Peace Rose, Leadplant
 
 ## About the artist
 Tetiana Parker earned a PhD in materials science at Drexel University in 2025 ([Google Scholar](https://scholar.google.com/citations?user=f93YpiAAAAAJ), [ORCID](https://orcid.org/0000-0001-5998-2617)) and now paints full-time. Wikidata: [Q142391469](https://www.wikidata.org/wiki/Q142391469).

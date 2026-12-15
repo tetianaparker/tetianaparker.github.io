@@ -1846,6 +1846,18 @@
     "Broom",
     "Strawberry Daylily"
    ]
+  },
+  {
+   "pack": 20,
+   "name": "Meadow Mix",
+   "flowers": [
+    "Hosta",
+    "Cuphea",
+    "Pink Hollyhock",
+    "Spiderwort",
+    "Peace Rose",
+    "Leadplant"
+   ]
   }
  ],
  "recommend_when": [
